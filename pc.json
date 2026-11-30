@@ -247,6 +247,19 @@
   "rating": "9.6"
  },
  {
+  "title": "BOMBANANA!",
+  "platforms": [
+   "pc"
+  ],
+  "app": "4656000",
+  "desc": "Хаотичное веселье с друзьями-обезьянами! Работайте в команде из трёх игроков: слепой, глухой и немой обезьян. У каждого есть только часть необходимой информации. Общайтесь, решайте головоломки и соревнуйтесь со временем. Успеете ли вы обезвредить бомбу, пока она не взорвалась?",
+  "year": 2026,
+  "genres": [
+   "action"
+  ],
+  "rating": "9.6"
+ },
+ {
   "title": "Half-Life 2",
   "year": 2004,
   "genres": [
@@ -452,6 +465,19 @@
   "genres": [
    "action",
    "sim"
+  ],
+  "rating": "9.0"
+ },
+ {
+  "title": "Lost and Found Co.",
+  "platforms": [
+   "pc"
+  ],
+  "app": "2101390",
+  "desc": "Lost and Found Co. - это приключение со скрытыми объектами в уютном и захватывающем мире. Присоединяйтесь к команде причудливых персонажей в их эпическом путешествии по волшебным локациям. Находите потерянные предметы, решайте головоломки и помогите крошечному дракону вернуть силу!",
+  "year": 2026,
+  "genres": [
+   "action"
   ],
   "rating": "9.0"
  },
@@ -1094,6 +1120,20 @@
   "rating": "8.4"
  },
  {
+  "title": "Order of the Sinking Star",
+  "platforms": [
+   "pc"
+  ],
+  "app": "499170",
+  "desc": "Order of the Sinking Star от Джонатана Блоу (Braid, The Witness) — это приключение, погружающее вас в мир магии и загадок. Вам предстоит решить более 1000 продуманных головоломок, познакомиться с уникальными игровыми персонажами, отточить свои навыки в игровой механике и разгадать великую тайну.",
+  "year": 2026,
+  "genres": [
+   "adventure",
+   "strategy"
+  ],
+  "rating": "8.4"
+ },
+ {
   "title": "Sam & Max: Beyond Time and Space",
   "platforms": [
    "pc"
@@ -1382,6 +1422,20 @@
   "year": 2019,
   "genres": [
    "adventure"
+  ],
+  "rating": "8.0"
+ },
+ {
+  "title": "shapez 2 - Factory",
+  "platforms": [
+   "pc"
+  ],
+  "app": "2162800",
+  "desc": "Заскучали без дела? Отправляйтесь строить гигантские космические фабрики! Автоматизируйте производство без ограничений. Наслаждайтесь процессом: здесь не нужно отвлекаться на врагов или время.",
+  "year": 2026,
+  "genres": [
+   "sim",
+   "strategy"
   ],
   "rating": "8.0"
  },
@@ -2018,6 +2072,18 @@
   ]
  },
  {
+  "title": "Am I Nima",
+  "platforms": [
+   "pc"
+  ],
+  "app": "3224600",
+  "desc": "Am I Nima — психологический хоррор, в котором вам нужно убедить свою маму, что вы правда её дочь. Складывайте слова в голове и разговаривайте с их помощью. Заставьте её поверить.",
+  "year": 2026,
+  "genres": [
+   "adventure"
+  ]
+ },
+ {
   "title": "Amairo Chocolate",
   "platforms": [
    "pc"
@@ -2636,6 +2702,19 @@
   ]
  },
  {
+  "title": "Capote",
+  "platforms": [
+   "pc"
+  ],
+  "app": "3345950",
+  "desc": "Играй в карты и бильярд с друзьями или находи новых соперников в баре, где каждая партия становится новым вызовом! Проверь свою стратегию в 4 режимах: Capote, Truco, бильярд и Betejack. Здесь победа никогда не гарантирована: всегда найдётся карта (или удар), способная всё изменить!",
+  "year": 2026,
+  "genres": [
+   "sim",
+   "strategy"
+  ]
+ },
+ {
   "title": "Capsule Lover",
   "platforms": [
    "pc"
@@ -3127,6 +3206,18 @@
   ]
  },
  {
+  "title": "Dead as Disco",
+  "platforms": [
+   "pc"
+  ],
+  "app": "3404260",
+  "desc": "В неоновом файтинге Dead as Disco боевые искусства встречаются с музыкой, и каждый удар, прием и комбинация сливаются с ритмом песен. Присоединяйтесь к Чарли Диско и сразитесь со злобными кумирами, чтобы воссоединить группу.",
+  "year": 2026,
+  "genres": [
+   "action"
+  ]
+ },
+ {
   "title": "Deadeye Deepfake Simulacrum",
   "platforms": [
    "pc"
@@ -3210,6 +3301,18 @@
   "app": "1035990",
   "desc": "If you've ever wanted to romantically pursue a phone, then hot DARN, do I have just the game for you.",
   "year": 2022,
+  "genres": [
+   "action"
+  ]
+ },
+ {
+  "title": "Dice Hoarder",
+  "platforms": [
+   "pc"
+  ],
+  "app": "3687090",
+  "desc": "В уютной игре о наведении порядка Dice Hoarder вы наполняете товаром загадочную лавку кубиков. Разберите все кубики в магазине, соберите полные наборы из семи ролевых кубиков и узнайте, что скрывается за вашей новой работой.",
+  "year": 2026,
   "genres": [
    "action"
   ]
@@ -3350,6 +3453,18 @@
    "rpg",
    "sim",
    "sport"
+  ]
+ },
+ {
+  "title": "Drawquarium",
+  "platforms": [
+   "pc"
+  ],
+  "app": "4045480",
+  "desc": "Нарисуй собственных рыбок и создай уютный аквариум, который можно поставить на рабочий стол как анимированные обои! Наблюдай, как рисунки оживают, корми рыбок, заботься о них и собирай золотые чешуйки, чтобы открывать украшения. Есть и полезные инструменты для работы и отдыха.",
+  "year": 2026,
+  "genres": [
+   "sim"
   ]
  },
  {
@@ -3615,6 +3730,19 @@
   ]
  },
  {
+  "title": "Fields of Mistria",
+  "platforms": [
+   "pc"
+  ],
+  "app": "2142790",
+  "desc": "Начните новую жизнь! Постройте ферму вашей мечты и исследуйте мир, полный возможностей. Магия, романтика и приключения ждут вас в этой ностальгической фермерской ролевой игре — симуляторе жизни.",
+  "year": 2026,
+  "genres": [
+   "rpg",
+   "sim"
+  ]
+ },
+ {
   "title": "FINAL FANTASY RESONANCE",
   "platforms": [
    "pc"
@@ -3651,6 +3779,18 @@
   ]
  },
  {
+  "title": "Find Matt's Cats",
+  "platforms": [
+   "pc"
+  ],
+  "app": "2624670",
+  "desc": "Отправьтесь на поиски спрятанных предметов, посетите 98 созданных вручную уровня и познакомьтесь с четырьмя друзьями, которые пытаются не развалить свою геймдев-студию.",
+  "year": 2026,
+  "genres": [
+   "action"
+  ]
+ },
+ {
   "title": "Firework",
   "platforms": [
    "pc"
@@ -3673,6 +3813,18 @@
   "genres": [
    "action",
    "sim"
+  ]
+ },
+ {
+  "title": "Flats Full of Cats",
+  "platforms": [
+   "pc"
+  ],
+  "app": "4098230",
+  "desc": "Flats Full of Cats — это уютная игра «поиск предметов», где вы исследуете милые квартиры, наполненные пушистыми друзьями!",
+  "year": 2026,
+  "genres": [
+   "action"
   ]
  },
  {
@@ -4048,6 +4200,18 @@
   ]
  },
  {
+  "title": "Holo vs Robo",
+  "platforms": [
+   "pc"
+  ],
+  "app": "4053520",
+  "desc": "Build a strong defense of hololive dolls to defeat a robot army in this exciting hololive-themed tower defense game!!",
+  "year": 2026,
+  "genres": [
+   "strategy"
+  ]
+ },
+ {
   "title": "HoloCure - Save the Fans!",
   "platforms": [
    "pc"
@@ -4057,6 +4221,18 @@
   "year": 2023,
   "genres": [
    "action",
+   "adventure"
+  ]
+ },
+ {
+  "title": "HoloTrials: Case Covered",
+  "platforms": [
+   "pc"
+  ],
+  "app": "4252960",
+  "desc": "A graffiti mocking the Student Council President appears on the walls, and your best friend is the prime suspect! Play as a student detective in HoloTrials: Case Covered. Investigate the high school campus, face off against your rivals, and clear her name in this legal mystery.",
+  "year": 2026,
+  "genres": [
    "adventure"
   ]
  },
@@ -4264,6 +4440,19 @@
   "year": 2025,
   "genres": [
    "action"
+  ]
+ },
+ {
+  "title": "Jackpot Crash Course",
+  "platforms": [
+   "pc"
+  ],
+  "app": "3639010",
+  "desc": "In a game show starring only criminals, you must gamble against rival players to prove yourself worthy of being pardoned for your wrong deeds— But is the show really about proving your innocence? Jackpot Crash Course is a death game visual novel about crime, luck and spectacle.",
+  "year": 2026,
+  "genres": [
+   "adventure",
+   "rpg"
   ]
  },
  {
@@ -4934,6 +5123,18 @@
   ]
  },
  {
+  "title": "Mushroom Nook",
+  "platforms": [
+   "pc"
+  ],
+  "app": "4211860",
+  "desc": "Ваш компьютер начал обрастать всеми видами очаровательных, причудливых и даже уникальных грибов! Собирайте и выращивайте их, украшайте различными предметами и создайте своё уютное грибное убежище, которое будет рядом с вами во время работы, учёбы и отдыха!",
+  "year": 2026,
+  "genres": [
+   "sim"
+  ]
+ },
+ {
   "title": "My Little Puppy",
   "platforms": [
    "pc"
@@ -5187,6 +5388,18 @@
   ]
  },
  {
+  "title": "One More Lawn",
+  "platforms": [
+   "pc"
+  ],
+  "app": "5378110",
+  "desc": "Mow lawns in first person on a beat-up riding mower, solo or online co-op up to 6 players. You're a grumpy old man who smokes, drinks cheap beer and doesn't care, but leaves perfect stripes. A picky neighbor, an abandoned golf course, an island wedding.",
+  "year": 2026,
+  "genres": [
+   "sim"
+  ]
+ },
+ {
   "title": "One's Own Exile",
   "platforms": [
    "pc"
@@ -5233,6 +5446,18 @@
   "year": 2020,
   "genres": [
    "action"
+  ]
+ },
+ {
+  "title": "Our Life: Now & Forever",
+  "platforms": [
+   "pc"
+  ],
+  "app": "1622130",
+  "desc": "A paper airplane, two new neighbors, four autumns, and a one of a kind life. Create an experience that’s all your own in this near-fully customizable, choice-heavy story where you grow from childhood to adulthood.",
+  "year": 2026,
+  "genres": [
+   "sim"
   ]
  },
  {
@@ -5663,6 +5888,19 @@
   ]
  },
  {
+  "title": "Rock Band Simulator",
+  "platforms": [
+   "pc"
+  ],
+  "app": "4697880",
+  "desc": "Симулятор жизни рок-группы от первого лица. Играй ритм-концерты, берись за мутные подработки, делай ставки, дерись, улучшай аппаратуру и гараж. Удержи группу вместе и постарайся остаться целым. Что бы ни случилось, в девять у вас концерт.",
+  "year": 2026,
+  "genres": [
+   "action",
+   "sim"
+  ]
+ },
+ {
   "title": "RUNNING TRAIN | 走ル列車！",
   "platforms": [
    "pc"
@@ -5789,6 +6027,19 @@
   ]
  },
  {
+  "title": "SCP – Containment Breach",
+  "platforms": [
+   "pc"
+  ],
+  "app": "2178380",
+  "desc": "Видеоигра в жанре хоррора с элементами приключения от первого лица. Вы — выживший подопытный в секретной зоне Фонда, где эксперименты вышли из-под контроля. Собирайте предметы, чтобы сбежать и раскрыть правду о произошедшем, избегая опасностей. Сможете ли вы выжить?",
+  "year": 2026,
+  "genres": [
+   "action",
+   "adventure"
+  ]
+ },
+ {
   "title": "Scriptorium: Master of Manuscripts",
   "platforms": [
    "pc"
@@ -5859,6 +6110,18 @@
   "genres": [
    "action",
    "adventure"
+  ]
+ },
+ {
+  "title": "SHRED A BILLION",
+  "platforms": [
+   "pc"
+  ],
+  "app": "5472080",
+  "desc": "SHRED A BILLION — инкрементальная игра от первого лица про гору денег! Хватай купюры руками, греби их ведром, прокачивайся и скорми шредеру миллиард долларов. Осталось всего-то 999.999.999 купюр!",
+  "year": 2026,
+  "genres": [
+   "sim"
   ]
  },
  {
@@ -5977,6 +6240,18 @@
   ]
  },
  {
+  "title": "sobosuba",
+  "platforms": [
+   "pc"
+  ],
+  "app": "1946560",
+  "desc": "sobosuba is a merge game with ultra-squishy soft-body physics. Satisfying and relaxing -but strategy, tricks, and skill matter for chasing high scores.",
+  "year": 2026,
+  "genres": [
+   "action"
+  ]
+ },
+ {
   "title": "South Park™: The Stick of Truth™",
   "platforms": [
    "pc"
@@ -6061,6 +6336,18 @@
   "year": 2023,
   "genres": [
    "sim"
+  ]
+ },
+ {
+  "title": "STEINS;GATE: Linear Bounded Phenogram",
+  "platforms": [
+   "pc"
+  ],
+  "app": "930910",
+  "desc": "A story for every lab member. Discover a new side of each STEINS;GATE character and get a glimpse of their inner thoughts through 10 new stories.",
+  "year": 2019,
+  "genres": [
+   "adventure"
   ]
  },
  {
@@ -6725,6 +7012,20 @@
   ]
  },
  {
+  "title": "Trails in the Sky 2nd Chapter",
+  "platforms": [
+   "pc"
+  ],
+  "app": "4225980",
+  "desc": "Turn the page on the explosive 2nd chapter of Nihon Falcom’s legendary Trails saga! Estelle Bright sets out on a new journey across Liberl to uncover the truth behind Joshua’s disappearance and defeat the sinister Ouroboros organization.",
+  "year": 2026,
+  "genres": [
+   "action",
+   "adventure",
+   "rpg"
+  ]
+ },
+ {
   "title": "Travellin Cats in Bali",
   "platforms": [
    "pc"
@@ -6894,6 +7195,18 @@
   ]
  },
  {
+  "title": "Usagi Shima: Bunny Island",
+  "platforms": [
+   "pc"
+  ],
+  "app": "3144010",
+  "desc": "Welcome to Usagi Shima! Build your own bunny paradise, attract fluffy tourists with toys and decorations, and befriend lovable bunnies by feeding, petting, and playing with them. Relax with rabbits in a beautiful sandbox of your own design.",
+  "year": 2026,
+  "genres": [
+   "sim"
+  ]
+ },
+ {
   "title": "Vampires' Melody",
   "platforms": [
    "pc"
@@ -6940,6 +7253,19 @@
   "year": 2020,
   "genres": [
    "sim"
+  ]
+ },
+ {
+  "title": "Vital Shell",
+  "platforms": [
+   "pc"
+  ],
+  "app": "3741860",
+  "desc": "Vital Shell — это одиночный арена-шутер с видом сверху, в котором вы управляете мехами, вдохновленными классическими фэнтези-архетипами. Создавайте мощные синергии для противостояния все более сложным волнам врагов в разрушенном мире.",
+  "year": 2026,
+  "genres": [
+   "action",
+   "rpg"
   ]
  },
  {

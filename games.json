@@ -24889,6 +24889,20 @@
   ]
  },
  {
+  "title": "Are You A Pilot",
+  "platforms": [
+   "steam"
+  ],
+  "app": "4717260",
+  "desc": "Are You A Pilot is a free-to-play neon arcade runner about speed, reflexes, and survival. Dodge obstacles, collect plasma, fire lasers, unlock skins, chase high scores, and jump into online squad runs.",
+  "year": 2026,
+  "genres": [
+   "action",
+   "racing",
+   "sport"
+  ]
+ },
+ {
   "title": "AREA MAN LIVES",
   "platforms": [
    "steam"
@@ -25406,6 +25420,20 @@
   "year": 2019,
   "genres": [
    "adventure"
+  ]
+ },
+ {
+  "title": "Bad Grip Club",
+  "platforms": [
+   "steam"
+  ],
+  "app": "4754860",
+  "desc": "Bad Grip Club — кооперативная игра о скалолазании на физике: цепляйтесь за уступы, вытаскивайте друзей на скалы, используйте нелепые предметы и выживайте в четырёх мультяшных биомах. Играйте на ПК или в VR, объединяйтесь с друзьями на разных платформах и наслаждайтесь хаосом вместе!",
+  "year": 2026,
+  "genres": [
+   "action",
+   "adventure",
+   "sim"
   ]
  },
  {
@@ -30799,6 +30827,19 @@
    "sim",
    "sport",
    "strategy"
+  ]
+ },
+ {
+  "title": "Fate of the Minotaur",
+  "platforms": [
+   "steam"
+  ],
+  "app": "4021880",
+  "desc": "Within this narrative VR experience FATE OF THE MINOTAUR, players descend into the mythical labyrinth, learn about the Minotaur’s tragic story and confront him to escape.",
+  "year": 2025,
+  "genres": [
+   "action",
+   "adventure"
   ]
  },
  {
@@ -38249,6 +38290,18 @@
   "app": "536370",
   "desc": "Percussive VR is a collection of virtual musical instruments you can play in your home! Learn, practice, perform, or just play — your own creativity is the limit.",
   "year": 2020,
+  "genres": [
+   "sim"
+  ]
+ },
+ {
+  "title": "Perfect Pancakes",
+  "platforms": [
+   "steam"
+  ],
+  "app": "5454640",
+  "desc": "An experimental VR cooking game with liquid and soft-body physics. VR Required.",
+  "year": 2026,
   "genres": [
    "sim"
   ]
