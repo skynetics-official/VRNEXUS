@@ -28109,6 +28109,20 @@
   ]
  },
  {
+  "title": "Crystal Conquest",
+  "platforms": [
+   "steam"
+  ],
+  "app": "2786380",
+  "desc": "Crystal Conquest is a free-to-play VR game where you control the elements and battle for victory. Harness the power of fire, water, earth, and air in epic 3v3 MOBA-inspired combat, intense duels, and a soloable tower defense mode!",
+  "year": 2025,
+  "genres": [
+   "action",
+   "rpg",
+   "strategy"
+  ]
+ },
+ {
   "title": "Crystal Raiders VR",
   "platforms": [
    "steam"
@@ -32610,6 +32624,18 @@
   "app": "618500",
   "desc": "Hailstorm VR is a high time-to-kill, sci-fi arena shooter that lets players create the type of game they want to play. Customization options include game modes, variants, weapon spawns, scoring, health/shield, bots, and mobility style, among others.",
   "year": 2017,
+  "genres": [
+   "action"
+  ]
+ },
+ {
+  "title": "Hamburg: 'Neue Burg' VR",
+  "platforms": [
+   "steam"
+  ],
+  "app": "2769660",
+  "desc": "Hamburg 1000 years ago: an immersive Virtual Reality Experience with a lot of interactive stations and a detailed reconstruction of a castle and the harbour in the year of 1024. Roam around freely or follow the guided tour in English language.",
+  "year": 2024,
   "genres": [
    "action"
   ]
@@ -42386,6 +42412,18 @@
   ]
  },
  {
+  "title": "Stratogun",
+  "platforms": [
+   "steam"
+  ],
+  "app": "3088430",
+  "desc": "Stratogun — это сверхбыстрый аркадный космо-шутер, в котором доля секунды решает: жить вам или погибнуть. Открывайте оружие, корабли и усиления, чтобы завоевать Красную орбиту и место в таблице лидеров.",
+  "year": 2025,
+  "genres": [
+   "action"
+  ]
+ },
+ {
   "title": "STRAYLIGHT",
   "platforms": [
    "steam"
@@ -48048,6 +48086,21 @@
    "adventure",
    "rpg",
    "sport"
+  ]
+ },
+ {
+  "title": "草莓味儿Strawberry Flavor Sci-Fi",
+  "platforms": [
+   "steam"
+  ],
+  "app": "3837160",
+  "desc": "Like strawberries? If they went extinct, how would we find their taste again? This fundamentalist suspense & sci-fi visual novel lets you step into the shoes of an Ocular to unravel a series of conspiracies woven from tech ethics and human nature in a near-future world that could arrive anytime.",
+  "year": 2026,
+  "genres": [
+   "adventure",
+   "rpg",
+   "sim",
+   "strategy"
   ]
  },
  {
