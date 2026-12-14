@@ -24405,6 +24405,18 @@
   ]
  },
  {
+  "title": "Alt Video - Personal Retro Video Store",
+  "platforms": [
+   "steam"
+  ],
+  "app": "5376840",
+  "desc": "Ваша коллекция фильмов на полках видеопроката начала нулевых. Добавьте медиатеку Jellyfin, Plex или Emby, пройдитесь по рядам, снимите с полки коробку, спросите совета у девушки за стойкой и посмотрите фильм в кинозале прямо в прокате.",
+  "year": 2026,
+  "genres": [
+   "sim"
+  ]
+ },
+ {
   "title": "Altered Algorithm",
   "platforms": [
    "steam"
@@ -24871,6 +24883,18 @@
   ],
   "app": "4103250",
   "desc": "Record 3D spatial videos with Arcturus Vision Camera and watch them on Steam Frame.",
+  "year": 2026,
+  "genres": [
+   "action"
+  ]
+ },
+ {
+  "title": "Arcturus Vision Gaussian XR",
+  "platforms": [
+   "steam"
+  ],
+  "app": "3977540",
+  "desc": "Explore 3D Gaussian splats in immersive VR, running natively on Steam Frame. Move through included example scenes (all captured with Arcturus Vision Camera on Steam Frame), change their scale, and view your own compatible splats to experience them in three dimensions.",
   "year": 2026,
   "genres": [
    "action"
@@ -28068,6 +28092,18 @@
   ]
  },
  {
+  "title": "Crumbling",
+  "platforms": [
+   "steam"
+  ],
+  "app": "1701870",
+  "desc": "Woosh! Bam! Pow! Remember playing with action figures? Put on your VR headset, grab your favorite Crumbling and fight your way through an onslaught of plastic monsters in this unique third-person action rogue-like that brings you right back to your childhood!",
+  "year": 2024,
+  "genres": [
+   "action"
+  ]
+ },
+ {
   "title": "Cruo Domine",
   "platforms": [
    "steam"
@@ -29891,6 +29927,19 @@
    "action",
    "sim",
    "sport"
+  ]
+ },
+ {
+  "title": "Déjà-vu VR",
+  "platforms": [
+   "steam"
+  ],
+  "app": "1781270",
+  "desc": "In the city of “Evia” several residents are infected with light. A girl discovers what appears to be the host. It befriends it, feeds it and houses it. Not to the delight of the other residents. They want to drive the landlord away. A persecution begins ...",
+  "year": 2021,
+  "genres": [
+   "adventure",
+   "sim"
   ]
  },
  {
@@ -32794,6 +32843,19 @@
   ]
  },
  {
+  "title": "Haymaker",
+  "platforms": [
+   "steam"
+  ],
+  "app": "2855020",
+  "desc": "Haymaker is a physics-first VR brawler where every punch, grab, kick, and weapon strike is driven by physics. Battle reactive AI, use everyday objects as weapons, and test your skills in Sandbox, Roguelite, and Tournament modes.",
+  "year": 2026,
+  "genres": [
+   "action",
+   "sim"
+  ]
+ },
+ {
   "title": "Head Collector VR",
   "platforms": [
    "steam"
@@ -32995,6 +33057,18 @@
   "year": 2019,
   "genres": [
    "sim"
+  ]
+ },
+ {
+  "title": "HERE - Immersive Music Theater",
+  "platforms": [
+   "steam"
+  ],
+  "app": "4022770",
+  "desc": "Step into the future of immersive storytelling with HERE, a groundbreaking app for PCVR that brings music theatre into your home.",
+  "year": 2025,
+  "genres": [
+   "action"
   ]
  },
  {
@@ -43194,6 +43268,18 @@
   ]
  },
  {
+  "title": "Terrified Gorillas",
+  "platforms": [
+   "steam"
+  ],
+  "app": "5464620",
+  "desc": "A co-op VR horror game. You're a gorilla trapped in Primal Dynamics' abandoned test facilities, and the monsters know you're here. Climb, run and hide through mazes, sewers and the backrooms with your friends, or become the monster in Monster Hunt.",
+  "year": 2026,
+  "genres": [
+   "action"
+  ]
+ },
+ {
   "title": "Tesseract VR",
   "platforms": [
    "steam"
@@ -45275,6 +45361,19 @@
   ]
  },
  {
+  "title": "VChat",
+  "platforms": [
+   "steam"
+  ],
+  "app": "2084380",
+  "desc": "I wanted to have a secondary voice social space that could be used for motion capture with just a normal webcam and only a low configuration computer. So VChat was born, and it supports both single-user virtual host mode and virtual image voice chatting and dating using network matching mode.",
+  "year": 2024,
+  "genres": [
+   "rpg",
+   "sim"
+  ]
+ },
+ {
   "title": "VE FPSO TOUR in VR",
   "platforms": [
    "steam"
@@ -45374,6 +45473,20 @@
    "action",
    "adventure",
    "sport"
+  ]
+ },
+ {
+  "title": "Vertigo Rush",
+  "platforms": [
+   "steam"
+  ],
+  "app": "1483380",
+  "desc": "Vertigo Rush is a high-speed VR racing game where your hands are your engine. Climb, swing and fly through visually stunning tracks. Race against AI, compete in global Time Trial leaderboards, or challenge up to 10 friends online with polished, precision hand-based movement.",
+  "year": 2026,
+  "genres": [
+   "action",
+   "adventure",
+   "racing"
   ]
  },
  {

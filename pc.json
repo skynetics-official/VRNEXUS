@@ -6663,6 +6663,18 @@
   ]
  },
  {
+  "title": "The House in Fata Morgana: A Requiem for Innocence",
+  "platforms": [
+   "pc"
+  ],
+  "app": "804700",
+  "desc": "\"A Requiem for Innocence\" is a companion to the visual novel \"The House in Fata Morgana.\" It tells the tale of a young man dragged down by his ambitions and a girl both worshiped as a saint and maligned as a witch. For them, there is no happily ever after.",
+  "year": 2018,
+  "genres": [
+   "adventure"
+  ]
+ },
+ {
   "title": "The Last Salvage Squad",
   "platforms": [
    "pc"
@@ -6924,6 +6936,19 @@
   ]
  },
  {
+  "title": "The Zone - FPV Drone Simulator",
+  "platforms": [
+   "pc"
+  ],
+  "app": "3491280",
+  "desc": "Learn new tricks, improve your freestyle flow, get inspiration by spectating other pilots, or learn to fly in the first place. The drone setup and physics are already dialed in by Pro pilots, so no need to mess with complicated settings.",
+  "year": 2025,
+  "genres": [
+   "racing",
+   "sim"
+  ]
+ },
+ {
   "title": "Threefold Recital 三相奇谈",
   "platforms": [
    "pc"
@@ -7034,6 +7059,18 @@
    "action",
    "adventure",
    "rpg"
+  ]
+ },
+ {
+  "title": "Towers of Babble",
+  "platforms": [
+   "pc"
+  ],
+  "app": "4984400",
+  "desc": "Word Game Tower Defense. Spell AXE to harvest wood. Spell FORT to make an armored tower. Every word you spell becomes a tower with unique stats and powers. Every word is also a unique level with procedural challenges. 121,683 levels. Together we must clear them all to reach paradise.",
+  "year": 2026,
+  "genres": [
+   "strategy"
   ]
  },
  {
